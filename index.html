@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cafelin - Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/> 
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Tagesschrift&display=swap" rel="stylesheet">
+</head>
+<body>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const revealElements = document.querySelectorAll('.scroll-reveal');
+    
+        const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            observer.unobserve(entry.target); // Solo se revela una vez
+            }
+        });
+        }, { threshold: 0.1 });
+    
+        revealElements.forEach(el => observer.observe(el));
+    });
+
+    </script>
+
+    
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">
+      <img src="img/nav-img.jpg"  alt="Cafelin  Logo" style=" width: auto;">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCafelin">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navCafelin">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+        <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        <li class="nav-item"><a class="nav-link" href="eventos.html">Eventos</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero container-fluid text-center py-5">
+  <h1 class="display-4"><strong>BIENVENIDO  A  CAFELIN</strong></h1>
+  <p class="lead">Tu rincón de café favorito</p>
+  <a href="menu.html" class="btn btn-dark mt-3">Ver nuestra carta</a>
+</header>
+
+
+<section class="container py-5">
+    <div id="customCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+          <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="2"></button>
+        </div>
+      
+        <div class="carousel-inner">
+          <div class="carousel-item active position-relative">
+            <a href="...." target="_blank">
+              <img src="img/evento1.webp" class="d-block w-100 carousel-image" alt="Cata de Café Especial">
+              <div class="carousel-caption d-none d-md-block caption-hover">
+                <h5>Cata de Café Especial</h5>
+                <p>Una experiencia única para los amantes del café.</p>
+              </div>
+            </a>
+          </div>
+      
+          <div class="carousel-item position-relative">
+            <a href="Taller de Barista.html" target="_blank">
+              <img src="img/evento2.jpg" class="d-block w-100 carousel-image" alt="...">
+              <div class="carousel-caption d-none d-md-block caption-hover">
+                <h5>Taller de Barista</h5>
+                <p>Aprende a hacer el café perfecto.</p>
+              </div>
+            </a>
+          </div>
+      
+          <div class="carousel-item position-relative">
+            <a href="Espresso Colombia.html" target="_blank">
+              <img src="img/eco.jpg" class="d-block w-100 carousel-image" alt="...">
+              <div class="carousel-caption d-none d-md-block caption-hover">
+                <h5>Café de Novedad</h5>
+                <p>¡Prueba el sabor de colombia en tu taza!</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      
+        <button class="carousel-control-prev" type="button" data-bs-target="#customCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#customCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+</section>
+
+
+
+<section class="container my-5 selector-width">
+    <div class="historia-bloque scroll-reveal">
+      <h2 class="mb-3 scroll-reveal">Nuestra Filosofia</h2>
+      <p class="scroll-reveal">En Cafelin, creemos que el café es mucho más que una bebida: es una experiencia para los sentidos y un momento para reconectar.</p>
+      <p class="scroll-reveal">Seleccionamos granos de origen único, trabajamos de la mano con pequenos productores y cuidamos cada detalle del proceso de tostado para ofrecerte una taza llena de alma.&nbsp;</p>
+      <p class="scroll-reveal">Nuestra cafetería es un refugio para guienes valoran la calidad, la calidez y la pausa en medio delritmo diario.</p>
+      <p class="scroll-reveal">Cada sorbo es una invitación a descubrir el arte de vivir despacio.&nbsp;</p>
+      <p class="scroll-reveal">Bienvenido a Cafelin.</p>
+    </div>
+    <img src="img/historia-cafeteria.jpg" alt="Nuestra Filosofia" class="historia-float-img animate-slide-in scroll-reveal">
+</section>
+
+
+<div class="grid-container">
+    <div class="grid-item scroll-reveal">
+      <a href="https://www.instagram.com/p/DB9UvzFNnoK/" target="_blank">
+        <img src="https://images.squarespace-cdn.com/content/v1/59b313c9f43b5595acd882f9/1730745669367-692LR1TADWUFH4016WSW/image-asset.jpeg" alt="Imagen 1" />
+      </a>
+    </div>
+  
+    <div class="grid-item scroll-reveal">
+      <a href="https://www.instagram.com/p/DB4XEWSNBB1/" target="_blank">
+        <img src="https://images.squarespace-cdn.com/content/v1/59b313c9f43b5595acd882f9/1730580107475-P410KBPMR6ZTLYYZJ47J/image-asset.jpeg" alt="Imagen 2" />
+      </a>
+    </div>
+  
+    <div class="grid-item scroll-reveal">
+      <a href="https://www.instagram.com/p/DBwLy08Ny1q/" target="_blank">
+        <img src="https://images.squarespace-cdn.com/content/v1/59b313c9f43b5595acd882f9/1730308412161-ZS2S0RTJTL574BOB9248/image-asset.jpeg" alt="Imagen 3" />
+      </a>
+    </div>
+  
+    <div class="grid-item scroll-reveal">
+      <a href="https://www.instagram.com/p/DBohRcDt7SL/" target="_blank">
+        <img src="https://images.squarespace-cdn.com/content/v1/59b313c9f43b5595acd882f9/1730049771599-ILE35QTS7ASXIR1QWYCO/image-asset.jpeg" alt="Imagen 4" />
+      </a>
+    </div>
+    
+  
+    <div class="grid-item scroll-reveal">
+        <a href="https://www.instagram.com/p/DDE9WmNN_IH/" target="_blank">
+            <img src="https://images.squarespace-cdn.com/content/v1/59b313c9f43b5595acd882f9/1733151388888-P2TTQRXX6ISL7594WXEE/image-asset.jpeg?format=500w"
+                 alt="Post 1" class="img-fluid rounded shadow-sm">
+        </a>
+    </div>
+  
+    <div class="grid-item scroll-reveal">
+        <a href="https://www.instagram.com/p/DCObBu-t2X2/" target="_blank">
+            <img src="https://images.squarespace-cdn.com/content/v1/59b313c9f43b5595acd882f9/1731316791147-PT5L2SHJ8U88FYQH74BV/image-asset.jpeg?format=500w"
+                 alt="Post 7" class="img-fluid rounded shadow-sm">
+        </a>
+    </div>
+  
+    <div class="grid-item scroll-reveal">
+        <a href="https://www.instagram.com/p/DCtAk8KS1qE/" target="_blank">
+            <img src="https://images.squarespace-cdn.com/content/v1/59b313c9f43b5595acd882f9/1732345964574-MT6RNNQUEHYKLTWGBIKT/image-asset.jpeg?format=500w"
+                 alt="Post 3" class="img-fluid rounded shadow-sm">
+        </a>
+    </div>
+  
+    <div class="grid-item scroll-reveal">
+        <a href="https://www.instagram.com/p/DCichcBobBc/" target="_blank">
+            <img src="https://images.squarespace-cdn.com/content/v1/59b313c9f43b5595acd882f9/1731994561744-ELMPBZMPH1D47A5Y61LK/image-asset.jpeg?format=500w"
+                 alt="Post 4" class="img-fluid rounded shadow-sm">
+          </a>
+    </div>
+  
+</div>
+
+
+  
+<!-- Footer -->
+<footer class="text-center text-light py-4">
+    <div class="container">
+      <div class="row">
+        <!-- Columna 1: Logo -->
+        <div class="col-12 col-md-4 mb-3 mb-md-0">
+          <div class="footer-logo">
+            <img src="img/logo.png" alt="Cafelin Logo" style="height: 5em; width: auto;">
+          </div>
+          <p>Carrer de Cafe, 10, Sants, 08014 Barcelona</p>
+          <p>Todos los Días 08:00-20:00</p>
+        </div>
+  
+  
+        <!-- Columna 2: Redes sociales -->
+        <div class="col-12 col-md-4 mb-3 mb-md-0">
+          <br>
+          <div class="social-icons">
+            <a href="https://www.instagram.com" class="me-3 text-decoration-none" target="_blank">
+              <i class="fab fa-instagram fa-2x" style="color: #f5f5f5;"></i>
+            </a>
+            <a href="https://www.facebook.com" class="me-3 text-decoration-none" target="_blank">
+              <i class="fab fa-facebook fa-2x" style="color: #f5f5f5;"></i>
+            </a>
+            <a href="https://www.twitter.com" class="me-3 text-decoration-none" target="_blank">
+              <i class="fab fa-twitter fa-2x" style="color: #f5f5f5;"></i>
+            </a>
+          </div>
+          <br>
+          <p>cafelinspainnoexiste@gmail.com</p>
+        </div>
+
+        <!-- Columna 3: Información de contacto y horarios -->
+        <div class="col-12 col-md-4 mb-3 mb-md-0">
+            <br>
+            <div>
+                <p>
+                    <a href="NULL" class="me-3 text-decoration-none" target="_blank">
+                        PARA RESERVAR
+                    </a>
+                </p>
+                <p>
+                    <a href="NULL" class="me-3 text-decoration-none" target="_blank">
+                        TRABAJA CON NOSOTROS
+                    </a>
+                </p>
+            </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="container mt-4">
+      <p>&copy; 2025 Cafelin. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

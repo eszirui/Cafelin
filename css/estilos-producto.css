@@ -1,0 +1,58 @@
+.producto-img {
+width: 100%;
+border-radius: 10px;
+object-fit: cover;
+}
+.tabla-info td {
+padding: 8px;
+border-bottom: 1px solid #553c29;;
+background-color: #00000000;
+}
+.tabla-info strong{
+    color:#553c29;
+}
+.btn-comprar {
+background-color: #553c29;
+color: #fff;
+width: 100%;
+margin-top: 1rem;
+transition: background-color 0.3s;
+}
+.btn-comprar:hover {
+background-color: #333;
+}
+.selector {
+margin-bottom: 1rem;
+    color:#553c29;
+}
+.descripcion {
+margin-top: 2rem;
+color: #553c29;
+line-height: 1.6;
+}
+
+
+.descripcion h5{
+color: 553c29;
+    font-weight: 700;
+}
+
+.tabla-info td{
+    color: #553c29;;
+}
+
+.descripcion p {
+  color: #553c29;  
+}
+
+h1 {
+  color: #c44b30;  
+  font-family: "Cal Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal
+}
+
+.list-group-item{
+    background-color:#00000000;
+    border: 0 dashed; 
+}

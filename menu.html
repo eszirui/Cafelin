@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menú · Cafelin </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <style>
+    .menu-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .accordion button:hover {
+        color: black;
+        background-color: skyblue;
+    }
+
+    .desktop-menu .menu-item{
+        margin: 0 1% 0 1%;
+        width: 22%;
+    }
+
+    .desktop-menu strong{
+        font-size: larger;
+    }
+
+
+    /* Mostrar solo en desktop */
+    .desktop-menu {
+      display: block;
+      width: 100%;
+    }
+
+    /* Mostrar solo en mobile */
+    .mobile-menu {
+      display: none;
+    }
+
+    @media (max-width: 767px) {
+      .desktop-menu {
+        display: none;
+      }
+      .mobile-menu {
+        display: block;
+      }
+    }
+    
+    h1 {
+      color: #c44b30;  
+      font-family: "Cal Sans", sans-serif;
+      font-weight: 400;
+      font-style: normal
+    }
+  </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Tagesschrift&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+        <img src="img/nav-img.jpg" alt="Cafelin Logo" style="width: auto;">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCafelin">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navCafelin">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" href="menu.html">Menú</a></li>
+            <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="eventos.html">Eventos</a></li>
+        </ul>
+        </div>
+    </div>
+    </nav>
+
+<div class="container my-5 mobile-menu">
+  <h1 class="mb-4 text-center">Nuestro Menú</h1>
+  <div class="accordion" id="menuAccordion">
+
+
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingCafe">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCafe">
+          Café
+        </button>
+      </h2>
+      <div id="collapseCafe" class="accordion-collapse collapse show" data-bs-parent="#menuAccordion">
+        <div class="accordion-body">
+            <p><strong>Espresso:</strong> Intenso y balanceado<strong>- 1.2 &#8364;</strong></p>
+            <p><strong>Espresso Doble:</strong> Intenso y balanceado <strong>- 2 &#8364;</strong></p>
+            <p><strong>Latte:</strong> Espresso con leche cremosa <strong>- 2 &#8364;</strong> </p>
+            <p><strong>Capuccino:</strong> Cremoso e intenso <strong>- 2.2 &#8364;</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingReposteria">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseReposteria">
+          Repostería
+        </button>
+      </h2>
+      <div id="collapseReposteria" class="accordion-collapse collapse" data-bs-parent="#menuAccordion">
+        <div class="accordion-body">
+          <p><strong>Croissant:</strong> Crujiente y con un buen pedazo de mantequilla<strong> - 2 &#8364;</strong></p>
+          <p><strong>Tarta Taten:</strong> Casera con canela<strong> - 3.5 &#8364;</strong></p>
+          <p><strong>Ensaimada:</strong> Directa de Mallorca a la mesa<strong> - 2.5 &#8364;</strong></p>
+          <p><strong>Cinnamon roll:</strong> Frosting de vainilla con buen de canela<strong> - 3.5 &#8364;</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingVegano">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseVegano">
+          Vegano
+        </button>
+      </h2>
+      <div id="collapseVegano" class="accordion-collapse collapse" data-bs-parent="#menuAccordion">
+        <div class="accordion-body">
+          <p><strong>Muffin de Plátano:</strong> Sin lácteos <strong> - 4.5 &#8364;</strong></p>
+          <p><strong>Galleta de Avena:</strong> Vegana con chispas <strong> - 3.5 &#8364;</strong></p>
+          <p><strong>Brownie Vegano:</strong> Receta hecha por nosotros <strong> - 4.5 &#8364;</strong></p>
+          <p><strong>Pastel con frosting de Garbanzos:</strong> Especial de verano <strong> - 3.5 &#8364;</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingBebidas">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBebidas">
+          Bebidas
+        </button>
+      </h2>
+      <div id="collapseBebidas" class="accordion-collapse collapse" data-bs-parent="#menuAccordion">
+        <div class="accordion-body">
+          <p><strong>Té Matcha:</strong> Estilo japonés <strong> - 3.5 &#8364;</strong></p>
+          <p><strong>Chai Latte:</strong> Infusión especiada <strong> - 3 &#8364;</strong></p>
+          <p><strong>Agua de Coco:</strong> Recién hecha <strong> - 3 &#8364;</strong></p>
+          <p><strong>Horchata:</strong> Especial de verano <strong> - 3 &#8364;</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="desktop-menu">
+    <section id="cafe" class="container my-5">
+      <h3 class="mb-4 text-center">Café</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/espresso.jpg" alt="Espresso">
+          <h5 class="mt-2">Espresso</h5>
+          <p>Intenso y balanceado.</p>
+          <strong>1.2 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/espresso-doble.jpg" alt="Espresso Doble">
+          <h5 class="mt-2">Espresso Doble</h5>
+          <p>Intenso y balanceado.</p>
+          <strong>2 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/latte.jpg" alt="Latte">
+          <h5 class="mt-2">Latte</h5>
+          <p>Espresso con leche cremosa.</p>
+          <strong>2 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/capuccino.jpg" alt="Capuccino">
+          <h5 class="mt-2">Capuccino</h5>
+          <p>Cremoso e intenso.</p>
+          <strong>2.2 &#8364;</strong>
+        </div>
+      </div>
+    </section>
+  
+    <section id="reposteria" class="container my-5">
+      <h3 class="mb-4 text-center">Repostería</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/croissant.jpg" alt="Croissant">
+          <h5 class="mt-2">Croissant</h5>
+          <p>Crujiente y con un buen pedazo de mantequilla.</p>
+          <strong>2 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/tarta-taten.jpg" alt="Tarta Taten">
+          <h5 class="mt-2">Tarta Taten</h5>
+          <p>Casera con canela.</p>
+          <strong>3.5 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/ensaimada.jpg" alt="Ensaimada">
+          <h5 class="mt-2">Ensaimada</h5>
+          <p>Directa de Mallorca a la mesa.</p>
+          <strong>2.5 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/cinnamon-roll.jpg" alt="Cinnamon Roll">
+          <h5 class="mt-2">Cinnamon Roll</h5>
+          <p>Frosting de vainilla con buen de canela.</p>
+          <strong>3.5 &#8364;</strong>
+        </div>
+      </div>
+    </section>
+  
+    <section id="vegano" class="container my-5">
+      <h3 class="mb-4 text-center">Opciones Veganas</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/muffin-platano.jpg" alt="Muffin de Plátano">
+          <h5 class="mt-2">Muffin de Plátano</h5>
+          <p>Sin lácteos.</p>
+          <strong>4.5 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/galleta-avena.jpg" alt="Galleta de Avena">
+          <h5 class="mt-2">Galleta de Avena</h5>
+          <p>Vegana con chispas.</p>
+          <strong>3.5 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/brownie-vegano.jpg" alt="Brownie Vegano">
+          <h5 class="mt-2">Brownie Vegano</h5>
+          <p>Receta hecha por nosotros.</p>
+          <strong>4.5 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/pastel-garbanzos.jpg" alt="Pastel de Garbanzos">
+          <h5 class="mt-2">Pastel con frosting de Garbanzos</h5>
+          <p>Especial de verano.</p>
+          <strong>3.5 &#8364;</strong>
+        </div>
+      </div>
+    </section>
+  
+    <section id="bebidas" class="container my-5">
+      <h3 class="mb-4 text-center">Otras Bebidas</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/te-matcha.jpg" alt="Té Matcha">
+          <h5 class="mt-2">Té Matcha</h5>
+          <p>Estilo japonés.</p>
+          <strong>3.5 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/chai-latte.jpg" alt="Chai Latte">
+          <h5 class="mt-2">Chai Latte</h5>
+          <p>Infusión especiada.</p>
+          <strong>3 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/agua-coco.jpg" alt="Agua de Coco">
+          <h5 class="mt-2">Agua de Coco</h5>
+          <p>Recién hecha.</p>
+          <strong>3 &#8364;</strong>
+        </div>
+        <div class="col-md-4 mb-4 menu-item">
+          <img src="img/horchata.jpg" alt="Horchata">
+          <h5 class="mt-2">Horchata</h5>
+          <p>Especial de verano.</p>
+          <strong>3 &#8364;</strong>
+        </div>
+      </div>
+    </section>
+  </div>
+
+<footer class="text-center text-light py-4">
+    <div class="container">
+      <div class="row">
+        <!-- Columna 1: Logo -->
+        <div class="col-12 col-md-4 mb-3 mb-md-0">
+          <div class="footer-logo">
+            <img src="img/logo.png" alt="Cafelin Logo" style="height: 5em; width: auto;">
+          </div>
+          <p>Carrer de Cafe, 10, Sants, 08014 Barcelona</p>
+          <p>Todos los Días 08:00-20:00</p>
+        </div>
+  
+  
+        <!-- Columna 2: Redes sociales -->
+        <div class="col-12 col-md-4 mb-3 mb-md-0">
+          <br>
+          <div class="social-icons">
+            <a href="https://www.instagram.com" class="me-3 text-decoration-none" target="_blank">
+              <i class="fab fa-instagram fa-2x" style="color: #f5f5f5;"></i>
+            </a>
+            <a href="https://www.facebook.com" class="me-3 text-decoration-none" target="_blank">
+              <i class="fab fa-facebook fa-2x" style="color: #f5f5f5;"></i>
+            </a>
+            <a href="https://www.twitter.com" class="me-3 text-decoration-none" target="_blank">
+              <i class="fab fa-twitter fa-2x" style="color: #f5f5f5;"></i>
+            </a>
+          </div>
+          <br>
+          <p>cafelinspainnoexiste@gmail.com</p>
+        </div>
+
+        <!-- Columna 3: Información de contacto y horarios -->
+        <div class="col-12 col-md-4 mb-3 mb-md-0">
+            <br>
+            <div>
+                <p>
+                    <a href="NULL" class="me-3 text-decoration-none" target="_blank">
+                        PARA RESERVAR
+                    </a>
+                </p>
+                <p>
+                    <a href="NULL" class="me-3 text-decoration-none" target="_blank">
+                        TRABAJA CON NOSOTROS
+                    </a>
+                </p>
+            </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="container mt-4">
+      <p>&copy; 2025 Cafelin. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
